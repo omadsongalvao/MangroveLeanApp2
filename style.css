@@ -1,0 +1,75 @@
+* {
+    width: 100%;
+    border: none;
+    border-radius: 18px;
+    padding: 16px;
+    background: #18372d;
+    color: white;
+    font-size: 16px;
+}
+
+textarea {
+    min-height: 100px;
+}
+
+.grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.gps-box {
+    margin-top: 20px;
+    background: #18372d;
+    border-radius: 20px;
+    padding: 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.gps-title {
+    font-weight: 700;
+}
+
+#gpsText {
+    margin-top: 5px;
+    font-size: 14px;
+    opacity: 0.7;
+}
+
+.gps-btn {
+    border: none;
+    background: #1f8f68;
+    color: white;
+    padding: 14px 18px;
+    border-radius: 16px;
+    font-weight: 700;
+}
+
+.save-btn,
+.export-btn {
+    width: 100%;
+    margin-top: 18px;
+    border: none;
+    padding: 18px;
+    border-radius: 20px;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.save-btn {
+    background: #1f8f68;
+    color: white;
+}
+
+.export-btn {
+    background: #ffffff;
+    color: #071b15;
+}
+
+#status {
+    margin-top: 20px;
+    text-align: center;
+    opacity: 0.8;
+}

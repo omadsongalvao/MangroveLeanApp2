@@ -1,0 +1,16 @@
+{
+  "name": "MangroveLeanApp",
+  "short_name": "MangroveLean",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#e8efe8",
+  "theme_color": "#1d3b2a",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

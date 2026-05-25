@@ -1,0 +1,49 @@
+!DOCTYPE html>
+<option>S</option>
+<option>SW</option>
+<option>W</option>
+<option>NW</option>
+</select>
+
+<label>Compartimento</label>
+<select id="compartment">
+<option>Borda</option>
+<option>Interior</option>
+<option>Canal</option>
+<option>Paliteiro</option>
+</select>
+
+<label>Observações</label>
+<textarea id="notes"></textarea>
+
+<div class="gps-box">
+<div>
+<span class="gps-title">GPS</span>
+<p id="gpsText">Nenhuma coordenada capturada</p>
+</div>
+
+<button class="gps-btn" onclick="captureGPS()">📍 GPS</button>
+</div>
+
+<input type="hidden" id="latitude">
+<input type="hidden" id="longitude">
+
+<button class="save-btn" onclick="saveData()">💾 Salvar Coleta</button>
+<button class="export-btn" onclick="exportCSV()">⬇️ Exportar CSV</button>
+
+</div>
+
+<div id="status"></div>
+
+</div>
+
+<script src="app.js"></script>
+
+<script>
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('service-worker.js');
+}
+</script>
+
+</body>
+</html>
